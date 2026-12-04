@@ -3,7 +3,7 @@ title: Anne-Rieke van Schaik
 photo: /imgs/people/Anne-Rieke van Schaik.jpeg
 role: ''
 status: alumni
-order: null
+order: 340
 link: ''
 ---
 
