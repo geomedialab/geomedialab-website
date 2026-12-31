@@ -3,7 +3,7 @@ title: CLUCA
 photo: /imgs/people/cluca.jpg
 role: ''
 status: current
-order: 10
+order: 50
 link: https://cluca.org/limpact
 ---
 
